@@ -1,0 +1,34 @@
+# Build output
+/simple-web-crawler
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+
+# Test and profiling output
+*.test
+*.out
+coverage.*
+*.prof
+
+# Go workspace file (local only)
+go.work
+go.work.sum
+
+# Secrets / local env
+.env
+.env.*
+
+# Editors and OS
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/settings.local.json
